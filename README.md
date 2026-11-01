@@ -2,6 +2,7 @@
 
 **CredenceAI** is a premium, privacy-first personal finance manager for Android. By leveraging on-device intelligence, it automatically intercepts and parses financial notification streams (from UPI apps, digital wallets, and bank SMS alerts) to log expenses in real time, eliminating the high friction and abandonment rates of manual logging.
 
+
 ---
 
 <p align="center">
