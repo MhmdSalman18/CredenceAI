@@ -5,6 +5,8 @@
 
 ---
 
+//bug in editing writen amount in smart credence
+
 <p align="center">
   <img src="app/src/main/res/drawable/credenceai_icon.png" width="128" height="128" alt="CredenceAI Icon" />
 </p>
