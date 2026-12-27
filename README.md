@@ -5,8 +5,6 @@
 
 ---
 
-
-
 //bug in editing writen amount in smart credence
 
 <p align="center">
